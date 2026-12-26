@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Petra Wallner – dva návrhy nového webu</title>
+  <style>
+    @font-face { font-family: "Fraunces"; font-style: italic; font-display: swap; src: url(assets/Fraunces-400i-latin.woff2) format("woff2"); }
+    @font-face { font-family: "Fraunces"; font-style: italic; font-display: swap; src: url(assets/Fraunces-400i-latin-ext.woff2) format("woff2"); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+1E00-1E9F, U+1EF2-1EFF, U+20A0-20AB, U+20AD-20C0; }
+    @font-face { font-family: "Jost"; font-style: normal; font-display: swap; src: url(assets/Jost-500-latin.woff2) format("woff2"); }
+    @font-face { font-family: "Jost"; font-style: normal; font-display: swap; src: url(assets/Jost-500-latin-ext.woff2) format("woff2"); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+1E00-1E9F, U+1EF2-1EFF, U+20A0-20AB, U+20AD-20C0; }
+    @font-face { font-family: "Parisienne"; font-style: normal; font-display: swap; src: url(assets/Parisienne-latin.woff2) format("woff2"); }
+    @font-face { font-family: "Parisienne"; font-style: normal; font-display: swap; src: url(assets/Parisienne-latin-ext.woff2) format("woff2"); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+1E00-1E9F, U+1EF2-1EFF, U+20A0-20AB, U+20AD-20C0; }
+    @font-face { font-family: "Alegreya Sans"; font-style: normal; font-display: swap; src: url(assets/AlegreyaSans-latin.woff2) format("woff2"); }
+    @font-face { font-family: "Alegreya Sans"; font-style: normal; font-display: swap; src: url(assets/AlegreyaSans-latin-ext.woff2) format("woff2"); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+1E00-1E9F, U+1EF2-1EFF, U+20A0-20AB, U+20AD-20C0; }
+    * { box-sizing: border-box; margin: 0; }
+    body { min-height: 100vh; display: grid; grid-template: auto 1fr / 1fr 1fr; background: linear-gradient(90deg, #faf5ef 50%, #f8edf2 50%); }
+    h1 { grid-column: 1 / -1; padding: 2rem 1.5rem 0; text-align: center; font: 1.15rem "Jost", sans-serif; color: #4a3a3c; }
+    main { display: contents; }
+    section { padding: clamp(1.5rem, 4vh, 3rem) clamp(1.25rem, 4vw, 5rem) 3rem; display: grid; gap: 1.4rem; align-content: center; justify-items: start; line-height: 1.5; }
+    h2 { font-weight: 400; line-height: 1.2; height: 4rem; display: flex; align-items: center; }
+    .nahled { display: block; width: 100%; transition: transform 0.5s; }
+    .nahled:hover { transform: translateY(-6px); }
+    img { display: block; width: 100%; height: auto; border-radius: inherit; }
+    .odkazy { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem 1.6rem; }
+    a { color: inherit; text-underline-offset: 0.3em; }
+    a:focus-visible { outline: 3px solid currentColor; outline-offset: 4px; }
+    .hlavni { color: #fff; text-decoration: none; padding: 0.8rem 1.9rem; transition: background 0.3s; }
+    .v1 { font: 1.15rem/1.5 "Jost", sans-serif; color: #2a211c; }
+    .v1 h2 { font: italic 400 clamp(2rem, 3.4vw, 3.2rem)/1.2 "Fraunces", serif; }
+    .v1 .nahled { border-radius: 14px; box-shadow: 0 1.2rem 3rem rgb(42 33 28 / 0.18); }
+    .v1 .hlavni { background: #b04f33; border-radius: 3rem; }
+    .v1 .hlavni:hover { background: #8f3c25; }
+    .v2 { font: 1.25rem/1.4 "Alegreya Sans", sans-serif; color: #533a4e; }
+    .v2 h2 { font: 400 clamp(2.4rem, 4vw, 3.8rem)/1.1 "Parisienne", cursive; color: #a34a6e; }
+    .v2 .nahled { border-radius: 4rem 0.8rem; box-shadow: 0 1.2rem 3rem rgb(83 58 78 / 0.18); }
+    .v2 .hlavni { background: #a34a6e; border-radius: 1.6rem 0.4rem; }
+    .v2 .hlavni:hover { background: #533a4e; }
+    @media (max-width: 760px) {
+      body { display: block; background: #faf5ef; }
+      main { display: block; }
+      .v2 { background: #f8edf2; }
+      .v2 .nahled { border-radius: 2.4rem 0.6rem; }
+    }
+    @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+  </style>
+</head>
+<body>
+  <h1>Petra Wallner – dva návrhy nového webu</h1>
+  <main>
+    <section class="v1">
+      <h2>První verze</h2>
+      <a class="nahled" href="https://makeworks-urbio.github.io/wallner/" tabindex="-1" aria-hidden="true"><img src="assets/verze-1.webp" width="1280" height="800" alt=""></a>
+      <p>Teplé krémové tóny a velký portrét hned na úvod.</p>
+      <p class="odkazy"><a class="hlavni" href="https://makeworks-urbio.github.io/wallner/">Otevřít první verzi</a> <a href="https://makeworks-urbio.github.io/wallner/de/" lang="de" hreflang="de">Deutsch</a></p>
+    </section>
+    <section class="v2">
+      <h2>Druhá verze</h2>
+      <a class="nahled" href="https://makeworks-urbio.github.io/wallner/v2/" tabindex="-1" aria-hidden="true"><img src="assets/verze-2.webp" width="1280" height="800" alt=""></a>
+      <p>Pudrová růžová, hedvábí a motýl z loga jako menu.</p>
+      <p class="odkazy"><a class="hlavni" href="https://makeworks-urbio.github.io/wallner/v2/">Otevřít druhou verzi</a> <a href="https://makeworks-urbio.github.io/wallner/v2/de/" lang="de" hreflang="de">Deutsch</a></p>
+    </section>
+  </main>
+</body>
+</html>
